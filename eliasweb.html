@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="es"> <!--indica que el idioma es español y contiene toda la pagina-->
+<head>
+
+    <meta charset="UTF-8"> <!--con esto nos permite usar caracteres especiales (á)-->
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"> 
+    <!--el meta name es para que funcione bien en celular-->
+
+    <title>PLAN NUTRICIONAL</title> <!--aca tenemos el titulo-->
+
+     <!-- Bootstrap -->
+   <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+
+    <link rel="stylesheet" href="style.css"> <!--coneccion con css-->
+
+</head>
+
+<body>
+
+   <div class="encabezado">
+    <div class="logo-titulo"> 
+
+        <img src="logoliceo.png" alt="Logo Liceo"> <!--con esto ponemos el logo del liceo en el encabezado-->
+
+        <h1>PLAN NUTRICIONAL</h1> <!--alado del logo, tambien encabezado-->
+
+    </div>
+
+</div>
+<div class="contenedor"> <!--las clases se crean para adjuntarlo todo y asi hacerlo mejor en el css-->
+
+    <div class="formulario">
+
+        <form>
+
+            <label for="sexo">Sexo:</label> <!--aca es un texto para el formulario, es como para dar la orden entre comillas-->
+
+            <select id="sexo">
+                <option>Seleccione</option>
+                <option>Masculino</option> <!--aca es un formulario en opciones-->
+                <option>Femenino</option>
+            </select>
+
+            <hr> <!--salto de linea con linea-->
+
+            <label for="edad">Edad:</label>
+
+            <input type="number"
+                   id="edad" 
+                   placeholder="Ingrese su edad"> <!--aqui es un input lo que da la opcion de escribir-->
+
+            <div class="botones">
+
+                <a href="maximoweb.html" class="btn btn-warning">
+                    Volver a La Página Anterior
+                </a>
+
+                <a href="jeremyweb.html" class="btn btn-warning">
+                    Siguiente Paso
+                </a>
+
+            </div>
+
+        </form>
+
+    </div>
+
+</div>
+</body>
+</html>

@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Plan Nutricional</title> <!--aca ponemos el titulo-->
+
+     <!-- Bootstrap -->
+   <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+
+    <!-- CSS conexion-->
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+    <!-- ENCABEZADO -->
+    <div class="encabezado">
+
+        <div class="logo-titulo"> <!--creamos una clase que contenga el logo y el titulo para un css mas sencillo y general-->
+
+            <img src="logoliceo.png" alt="Logo Liceo"> <!--aca le decimos la imagen q usamos-->
+
+            <h1>PLAN NUTRICIONAL</h1>
+
+        </div>
+
+    </div>
+
+    <!-- CONTENEDOR -->
+    <div class="container d-flex justify-content-center align-items-center mt-5">  <!--creamos mas clases y generalizamos para mejor uso del css-->
+ 
+        <!-- CAJA LOGIN -->
+        <div class="login-box">
+
+            <h2>INICIAR SESIÓN</h2> <!--ingresamos el titulo dentro del contenedor-->
+            <hr>
+            <form>
+
+                <!-- USUARIO __ primera opcion -->
+                <label for="usuario">Usuario:</label>
+
+                <input
+                type="text"
+                id="usuario"
+                class="form-control"
+                placeholder="Ingrese su usuario">
+
+                <!-- CONTRASEÑA __ segunda opcion-->
+                <label for="password">Contraseña:</label>
+
+                <!--aca que tipo son los botones-->
+                <input  
+                type="password"
+                id="password" 
+                class="form-control"
+                placeholder="Ingrese su contraseña">
+
+                <!-- BOTON -->
+                <div class="botones"><!--creamos clase botones para generalizar y mejor uso del css-->
+
+                    <a href="maximoweb.html" class="btn btn-warning">
+                        Ingresar <!--referenciamos las otras paginas para que la pagina se dirija de pagina en pagina-->
+                    </a>
+
+                </div>
+
+            </form>
+
+        </div>
+
+    </div>
+
+</body>
+</html>
